@@ -1,3 +1,4 @@
+~~~markdown
 # Binary Search - 704
 
 ## Problem Restatement
@@ -972,3 +973,4 @@ Binary search is like picking the middle spot in a range (like in a storybook, o
 That covers all the questions in a consistent, detailed, step-by-step way, illustrating **Problem Restatement**, **Brute Force**, **Optimization**, **Implementation** with line-by-line explanation, Q&A, summary, variants, and an analogy “like you’re 5 years old.” 
 
 **Hope this helps reinforce the fundamentals of Binary Search and how to identify & apply it across numerous problem patterns!**
+~~~
